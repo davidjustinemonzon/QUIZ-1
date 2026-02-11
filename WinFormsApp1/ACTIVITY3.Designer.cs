@@ -34,15 +34,15 @@
             button2 = new Button();
             button1 = new Button();
             label7 = new Label();
-            comboBox4 = new ComboBox();
-            textBox1 = new TextBox();
-            comboBox3 = new ComboBox();
-            comboBox2 = new ComboBox();
-            comboBox1 = new ComboBox();
+            mode = new ComboBox();
+            studentno = new TextBox();
+            schlr = new ComboBox();
+            yrlvl = new ComboBox();
+            programs = new ComboBox();
             label6 = new Label();
             label4 = new Label();
             label3 = new Label();
-            name = new TextBox();
+            studentname = new TextBox();
             dateTimePicker1 = new DateTimePicker();
             label5 = new Label();
             label2 = new Label();
@@ -82,19 +82,19 @@
             label33 = new Label();
             groupBox3 = new GroupBox();
             textBox67 = new TextBox();
-            textBox66 = new TextBox();
+            totaltuitionfee = new TextBox();
             label27 = new Label();
             label26 = new Label();
             groupBox2 = new GroupBox();
             label25 = new Label();
-            textBox65 = new TextBox();
-            textBox58 = new TextBox();
-            textBox59 = new TextBox();
-            textBox60 = new TextBox();
-            textBox61 = new TextBox();
-            textBox62 = new TextBox();
-            textBox63 = new TextBox();
-            textBox64 = new TextBox();
+            totalcredunit = new TextBox();
+            rm7 = new TextBox();
+            rm6 = new TextBox();
+            rm5 = new TextBox();
+            rm4 = new TextBox();
+            rm3 = new TextBox();
+            rm2 = new TextBox();
+            rm1 = new TextBox();
             day6 = new TextBox();
             day5 = new TextBox();
             textBox53 = new TextBox();
@@ -183,15 +183,15 @@
             groupBox1.Controls.Add(button2);
             groupBox1.Controls.Add(button1);
             groupBox1.Controls.Add(label7);
-            groupBox1.Controls.Add(comboBox4);
-            groupBox1.Controls.Add(textBox1);
-            groupBox1.Controls.Add(comboBox3);
-            groupBox1.Controls.Add(comboBox2);
-            groupBox1.Controls.Add(comboBox1);
+            groupBox1.Controls.Add(mode);
+            groupBox1.Controls.Add(studentno);
+            groupBox1.Controls.Add(schlr);
+            groupBox1.Controls.Add(yrlvl);
+            groupBox1.Controls.Add(programs);
             groupBox1.Controls.Add(label6);
             groupBox1.Controls.Add(label4);
             groupBox1.Controls.Add(label3);
-            groupBox1.Controls.Add(name);
+            groupBox1.Controls.Add(studentname);
             groupBox1.Controls.Add(dateTimePicker1);
             groupBox1.Controls.Add(label5);
             groupBox1.Controls.Add(label2);
@@ -254,49 +254,49 @@
             label7.TabIndex = 96;
             label7.Text = "Mode:";
             // 
-            // comboBox4
+            // mode
             // 
-            comboBox4.FormattingEnabled = true;
-            comboBox4.Location = new Point(997, 97);
-            comboBox4.Margin = new Padding(4, 3, 4, 3);
-            comboBox4.Name = "comboBox4";
-            comboBox4.Size = new Size(88, 23);
-            comboBox4.TabIndex = 95;
+            mode.FormattingEnabled = true;
+            mode.Location = new Point(997, 97);
+            mode.Margin = new Padding(4, 3, 4, 3);
+            mode.Name = "mode";
+            mode.Size = new Size(88, 23);
+            mode.TabIndex = 95;
             // 
-            // textBox1
+            // studentno
             // 
-            textBox1.Location = new Point(522, 19);
-            textBox1.Margin = new Padding(4, 3, 4, 3);
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(233, 23);
-            textBox1.TabIndex = 94;
+            studentno.Location = new Point(522, 19);
+            studentno.Margin = new Padding(4, 3, 4, 3);
+            studentno.Name = "studentno";
+            studentno.Size = new Size(233, 23);
+            studentno.TabIndex = 94;
             // 
-            // comboBox3
+            // schlr
             // 
-            comboBox3.FormattingEnabled = true;
-            comboBox3.Location = new Point(522, 94);
-            comboBox3.Margin = new Padding(4, 3, 4, 3);
-            comboBox3.Name = "comboBox3";
-            comboBox3.Size = new Size(233, 23);
-            comboBox3.TabIndex = 93;
+            schlr.FormattingEnabled = true;
+            schlr.Location = new Point(522, 94);
+            schlr.Margin = new Padding(4, 3, 4, 3);
+            schlr.Name = "schlr";
+            schlr.Size = new Size(233, 23);
+            schlr.TabIndex = 93;
             // 
-            // comboBox2
+            // yrlvl
             // 
-            comboBox2.FormattingEnabled = true;
-            comboBox2.Location = new Point(522, 55);
-            comboBox2.Margin = new Padding(4, 3, 4, 3);
-            comboBox2.Name = "comboBox2";
-            comboBox2.Size = new Size(233, 23);
-            comboBox2.TabIndex = 92;
+            yrlvl.FormattingEnabled = true;
+            yrlvl.Location = new Point(522, 55);
+            yrlvl.Margin = new Padding(4, 3, 4, 3);
+            yrlvl.Name = "yrlvl";
+            yrlvl.Size = new Size(233, 23);
+            yrlvl.TabIndex = 92;
             // 
-            // comboBox1
+            // programs
             // 
-            comboBox1.FormattingEnabled = true;
-            comboBox1.Location = new Point(105, 55);
-            comboBox1.Margin = new Padding(4, 3, 4, 3);
-            comboBox1.Name = "comboBox1";
-            comboBox1.Size = new Size(233, 23);
-            comboBox1.TabIndex = 91;
+            programs.FormattingEnabled = true;
+            programs.Location = new Point(105, 55);
+            programs.Margin = new Padding(4, 3, 4, 3);
+            programs.Name = "programs";
+            programs.Size = new Size(233, 23);
+            programs.TabIndex = 91;
             // 
             // label6
             // 
@@ -331,13 +331,13 @@
             label3.TabIndex = 16;
             label3.Text = "Student Number:";
             // 
-            // name
+            // studentname
             // 
-            name.Location = new Point(105, 16);
-            name.Margin = new Padding(4, 3, 4, 3);
-            name.Name = "name";
-            name.Size = new Size(233, 23);
-            name.TabIndex = 14;
+            studentname.Location = new Point(105, 16);
+            studentname.Margin = new Padding(4, 3, 4, 3);
+            studentname.Name = "studentname";
+            studentname.Size = new Size(233, 23);
+            studentname.TabIndex = 14;
             // 
             // dateTimePicker1
             // 
@@ -711,7 +711,7 @@
             // groupBox3
             // 
             groupBox3.Controls.Add(textBox67);
-            groupBox3.Controls.Add(textBox66);
+            groupBox3.Controls.Add(totaltuitionfee);
             groupBox3.Controls.Add(label27);
             groupBox3.Controls.Add(label26);
             groupBox3.Location = new Point(17, 434);
@@ -728,13 +728,13 @@
             textBox67.Size = new Size(302, 23);
             textBox67.TabIndex = 178;
             // 
-            // textBox66
+            // totaltuitionfee
             // 
-            textBox66.Location = new Point(117, 16);
-            textBox66.Margin = new Padding(4, 3, 4, 3);
-            textBox66.Name = "textBox66";
-            textBox66.Size = new Size(302, 23);
-            textBox66.TabIndex = 177;
+            totaltuitionfee.Location = new Point(117, 16);
+            totaltuitionfee.Margin = new Padding(4, 3, 4, 3);
+            totaltuitionfee.Name = "totaltuitionfee";
+            totaltuitionfee.Size = new Size(302, 23);
+            totaltuitionfee.TabIndex = 177;
             // 
             // label27
             // 
@@ -761,14 +761,14 @@
             // groupBox2
             // 
             groupBox2.Controls.Add(label25);
-            groupBox2.Controls.Add(textBox65);
-            groupBox2.Controls.Add(textBox58);
-            groupBox2.Controls.Add(textBox59);
-            groupBox2.Controls.Add(textBox60);
-            groupBox2.Controls.Add(textBox61);
-            groupBox2.Controls.Add(textBox62);
-            groupBox2.Controls.Add(textBox63);
-            groupBox2.Controls.Add(textBox64);
+            groupBox2.Controls.Add(totalcredunit);
+            groupBox2.Controls.Add(rm7);
+            groupBox2.Controls.Add(rm6);
+            groupBox2.Controls.Add(rm5);
+            groupBox2.Controls.Add(rm4);
+            groupBox2.Controls.Add(rm3);
+            groupBox2.Controls.Add(rm2);
+            groupBox2.Controls.Add(rm1);
             groupBox2.Controls.Add(day6);
             groupBox2.Controls.Add(day5);
             groupBox2.Controls.Add(textBox53);
@@ -859,69 +859,69 @@
             label25.TabIndex = 176;
             label25.Text = "Total Cred. Units:";
             // 
-            // textBox65
+            // totalcredunit
             // 
-            textBox65.Location = new Point(681, 252);
-            textBox65.Margin = new Padding(4, 3, 4, 3);
-            textBox65.Name = "textBox65";
-            textBox65.Size = new Size(86, 23);
-            textBox65.TabIndex = 175;
+            totalcredunit.Location = new Point(681, 252);
+            totalcredunit.Margin = new Padding(4, 3, 4, 3);
+            totalcredunit.Name = "totalcredunit";
+            totalcredunit.Size = new Size(86, 23);
+            totalcredunit.TabIndex = 175;
             // 
-            // textBox58
+            // rm7
             // 
-            textBox58.Location = new Point(963, 213);
-            textBox58.Margin = new Padding(4, 3, 4, 3);
-            textBox58.Name = "textBox58";
-            textBox58.Size = new Size(105, 23);
-            textBox58.TabIndex = 174;
+            rm7.Location = new Point(963, 213);
+            rm7.Margin = new Padding(4, 3, 4, 3);
+            rm7.Name = "rm7";
+            rm7.Size = new Size(105, 23);
+            rm7.TabIndex = 174;
             // 
-            // textBox59
+            // rm6
             // 
-            textBox59.Location = new Point(963, 184);
-            textBox59.Margin = new Padding(4, 3, 4, 3);
-            textBox59.Name = "textBox59";
-            textBox59.Size = new Size(105, 23);
-            textBox59.TabIndex = 173;
+            rm6.Location = new Point(963, 184);
+            rm6.Margin = new Padding(4, 3, 4, 3);
+            rm6.Name = "rm6";
+            rm6.Size = new Size(105, 23);
+            rm6.TabIndex = 173;
             // 
-            // textBox60
+            // rm5
             // 
-            textBox60.Location = new Point(963, 155);
-            textBox60.Margin = new Padding(4, 3, 4, 3);
-            textBox60.Name = "textBox60";
-            textBox60.Size = new Size(105, 23);
-            textBox60.TabIndex = 172;
+            rm5.Location = new Point(963, 155);
+            rm5.Margin = new Padding(4, 3, 4, 3);
+            rm5.Name = "rm5";
+            rm5.Size = new Size(105, 23);
+            rm5.TabIndex = 172;
             // 
-            // textBox61
+            // rm4
             // 
-            textBox61.Location = new Point(963, 126);
-            textBox61.Margin = new Padding(4, 3, 4, 3);
-            textBox61.Name = "textBox61";
-            textBox61.Size = new Size(105, 23);
-            textBox61.TabIndex = 171;
+            rm4.Location = new Point(963, 126);
+            rm4.Margin = new Padding(4, 3, 4, 3);
+            rm4.Name = "rm4";
+            rm4.Size = new Size(105, 23);
+            rm4.TabIndex = 171;
             // 
-            // textBox62
+            // rm3
             // 
-            textBox62.Location = new Point(963, 97);
-            textBox62.Margin = new Padding(4, 3, 4, 3);
-            textBox62.Name = "textBox62";
-            textBox62.Size = new Size(105, 23);
-            textBox62.TabIndex = 170;
+            rm3.Location = new Point(963, 97);
+            rm3.Margin = new Padding(4, 3, 4, 3);
+            rm3.Name = "rm3";
+            rm3.Size = new Size(105, 23);
+            rm3.TabIndex = 170;
             // 
-            // textBox63
+            // rm2
             // 
-            textBox63.Location = new Point(963, 70);
-            textBox63.Margin = new Padding(4, 3, 4, 3);
-            textBox63.Name = "textBox63";
-            textBox63.Size = new Size(105, 23);
-            textBox63.TabIndex = 169;
+            rm2.Location = new Point(963, 70);
+            rm2.Margin = new Padding(4, 3, 4, 3);
+            rm2.Name = "rm2";
+            rm2.Size = new Size(105, 23);
+            rm2.TabIndex = 169;
             // 
-            // textBox64
+            // rm1
             // 
-            textBox64.Location = new Point(963, 42);
-            textBox64.Margin = new Padding(4, 3, 4, 3);
-            textBox64.Name = "textBox64";
-            textBox64.Size = new Size(105, 23);
-            textBox64.TabIndex = 168;
+            rm1.Location = new Point(963, 42);
+            rm1.Margin = new Padding(4, 3, 4, 3);
+            rm1.Name = "rm1";
+            rm1.Size = new Size(105, 23);
+            rm1.TabIndex = 168;
             // 
             // day6
             // 
@@ -1577,16 +1577,16 @@
         private Label label2;
         private Label label5;
         private DateTimePicker dateTimePicker1;
-        private TextBox name;
+        private TextBox studentname;
         private Label label3;
         private Label label4;
         private Label label6;
-        private TextBox textBox1;
-        private ComboBox comboBox3;
-        private ComboBox comboBox2;
-        private ComboBox comboBox1;
+        private TextBox studentno;
+        private ComboBox schlr;
+        private ComboBox yrlvl;
+        private ComboBox programs;
         private Label label7;
-        private ComboBox comboBox4;
+        private ComboBox mode;
         private Label label11;
         private Label label24;
         private Label label23;
@@ -1609,14 +1609,14 @@
         private TextBox cc2;
         private TextBox cc1;
         private Label label25;
-        private TextBox textBox65;
-        private TextBox textBox58;
-        private TextBox textBox59;
-        private TextBox textBox60;
-        private TextBox textBox61;
-        private TextBox textBox62;
-        private TextBox textBox63;
-        private TextBox textBox64;
+        private TextBox totalcredunit;
+        private TextBox rm7;
+        private TextBox rm6;
+        private TextBox rm5;
+        private TextBox rm4;
+        private TextBox rm3;
+        private TextBox rm2;
+        private TextBox rm1;
         private TextBox day6;
         private TextBox day5;
         private TextBox textBox53;
@@ -1681,7 +1681,7 @@
         private Label label28;
         private Label label33;
         private TextBox textBox67;
-        private TextBox textBox66;
+        private TextBox totaltuitionfee;
         private Label label27;
         private Label label26;
         private TextBox textBox79;
